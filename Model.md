@@ -4,8 +4,9 @@ là một class, là kiểu 1 đối tg
 ví dụ khách hàng, phim
 
 code 
+```php
 class KhachHang extends Model {
-    protected $table = 'khach_hang';
-    protected $fillable = ['ten', 'email', 'so_dien_thoai'];
+    protected $fillable = ['ten', 'email'];
 }
+
 
