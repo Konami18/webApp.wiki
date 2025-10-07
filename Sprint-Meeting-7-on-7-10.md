@@ -14,3 +14,15 @@ API Controller là một loại controller chuyên biệt trong Laravel dùng đ
 Nó chịu trách nhiệm nhận request, gọi logic xử lý (model/service) và trả về dữ liệu ở dạng JSON cho client (web, mobile app, Postman, v.v.).
 
 Khác với các controller thông thường, API Controller không trả về view (HTML) mà chỉ trả về dữ liệu JSON hoặc mã phản hồi HTTP.
+2. Code 
+public function jsonGetUser(): JsonResponse
+{
+    // Lấy tất cả dữ liệu từ bảng users (thông qua model User)
+    $user = User::all();
+
+    // Giải mã JSON (mặc dù thực tế $user chưa phải JSON nên dòng này là thừa)
+    $jsonUser = json_decode(json: $user, associative: true);
+
+    // Trả dữ liệu về dạng JSON cho client
+    return response()->json(data: $jsonUser);
+}
