@@ -32,7 +32,7 @@ class apiController extends Controller
 
 
 
-demo:
+Demo:
 ![wiki_w7](https://github.com/user-attachments/assets/41a25e11-695c-4ddd-8221-bed28f046213)
 
 
