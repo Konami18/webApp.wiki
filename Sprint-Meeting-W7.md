@@ -4,10 +4,29 @@ Miêu tả:
 Phát triển RESTful API trong Laravel là việc xây dựng hệ thống backend có khả năng cung cấp, quản lý và trao đổi dữ liệu theo chuẩn REST thông qua Laravel — giúp các ứng dụng khác (web, mobile, IoT, v.v.) có thể tương tác với server một cách dễ dàng, hiệu quả và an toàn.
 
 code:
+//
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\Http\JsonResponse;
+use App\Models\User;
+
+class apiController extends Controller
+{
+    public function jsonGetUser(): JsonResponse
+    {
+        $user = User::all();
+        $jsonUser = json_decode(json: $user, associative: true);
+        return response()->json(data: $jsonUser);
+    }
+}
+//
 
 
 
-demo
+demo:
 
 
 User story 15: API Controller
