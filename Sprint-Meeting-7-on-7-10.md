@@ -15,6 +15,7 @@ Nó chịu trách nhiệm nhận request, gọi logic xử lý (model/service) v
 
 Khác với các controller thông thường, API Controller không trả về view (HTML) mà chỉ trả về dữ liệu JSON hoặc mã phản hồi HTTP.
 2. Code 
+//
 public function jsonGetUser(): JsonResponse
 {
     // Lấy tất cả dữ liệu từ bảng users (thông qua model User)
