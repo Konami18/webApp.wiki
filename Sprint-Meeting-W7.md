@@ -33,6 +33,7 @@ class apiController extends Controller
 
 
 demo:
+<img width="1920" height="1080" alt="wiki_w7" src="https://github.com/user-attachments/assets/98f88864-25d6-48d8-8c6d-ec72242abedf" />
 
 
 User story 15: API Controller
