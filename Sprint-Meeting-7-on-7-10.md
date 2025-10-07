@@ -6,3 +6,11 @@ Trong Laravel, RESTful API giúp xây dựng các endpoint cho phép CRUD (Creat
 Các route thường trả về dữ liệu dạng JSON để client (web, mobile app, Postman, v.v.) có thể sử dụng.
 
 Ví dụ: API quản lý danh sách người dùng, sản phẩm, bài viết...
+
+User Story 15: API Controller
+1. Miêu tả (What is it?)
+
+API Controller là một loại controller chuyên biệt trong Laravel dùng để xử lý các yêu cầu từ API (Application Programming Interface).
+Nó chịu trách nhiệm nhận request, gọi logic xử lý (model/service) và trả về dữ liệu ở dạng JSON cho client (web, mobile app, Postman, v.v.).
+
+Khác với các controller thông thường, API Controller không trả về view (HTML) mà chỉ trả về dữ liệu JSON hoặc mã phản hồi HTTP.
