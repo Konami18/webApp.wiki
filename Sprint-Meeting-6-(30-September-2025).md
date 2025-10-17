@@ -92,4 +92,5 @@ DB_USERNAME=user
 DB_PASSWORD=pass
 ```
 4. Chạy php artisan migrate để kiểm tra kết nối.
- > Kết quả: Laravel sẽ kết nối và lưu dữ liệu trực tiếp trên Aiven Cloud.
+
+_Kết quả: Laravel sẽ kết nối và lưu dữ liệu trực tiếp trên Aiven Cloud._
