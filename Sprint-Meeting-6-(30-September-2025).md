@@ -52,9 +52,25 @@ CSRF token dùng để bảo vệ các form POST/PUT/DELETE khỏi tấn công g
 Validation (xác thực dữ liệu) là quá trình kiểm tra tính hợp lệ của dữ liệu đầu vào trước khi lưu vào CSDL hoặc xử lý.
 
 → Dùng để ngăn người dùng nhập sai, thiếu, hoặc dữ liệu không hợp lệ.
+
 **Cách Laravel Validation hoạt động**
 
 Laravel có sẵn hệ thống kiểm tra dữ liệu tự động qua:
 * Controller
 * Request riêng (FormRequest)
 * Validator thủ công
+**Cách dùng phổ biến nhất (trong Controller)**
+```
+public function store(Request $request)
+{
+    $validated = $request->validate([
+        'name'  => 'required|min:3|max:100',
+        'email' => 'required|email|unique:users',
+        'age'   => 'nullable|integer|min:18',
+    ]);
+
+    // Nếu hợp lệ, tiếp tục xử lý
+    User::create($validated);
+    return redirect()->back()->with('success', 'Thêm người dùng thành công');
+}
+```
