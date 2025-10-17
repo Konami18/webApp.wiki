@@ -24,14 +24,14 @@ Framework Laravel giúp tăng tốc phát triển web.
 ## 3.Cấu trúc điều khiển
 ### if-else
 Dùng để kiểm tra điều kiện và thực hiện hành động nếu điều kiện đúng
-``$age = 18;
+```$age = 18;
 
 if ($age >= 18) {
     echo "Đủ tuổi đăng ký tài khoản!";
 } else {
     echo "Chưa đủ tuổi!";
 }
-``
+```
 ### switch-case
 Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhiều if – else if
 ### vòng lặp
