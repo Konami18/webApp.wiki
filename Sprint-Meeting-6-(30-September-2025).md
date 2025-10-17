@@ -39,3 +39,22 @@ CSRF token dùng để bảo vệ các form POST/PUT/DELETE khỏi tấn công g
 * Laravel tự sinh token CSRF và lưu trong session/cookie của người dùng.
 * Khi gửi form, token đó được gửi kèm để xác thực yêu cầu là hợp lệ.
 * Nếu token sai hoặc thiếu → Laravel chặn request (lỗi 419 | Page Expired).
+
+**Các nơi thường dùng @csrf**
+* Đăng nhập: login.blade.php
+* Đăng ký: register.blade.php
+* Đăng xuất: logout.blade.php
+* Form thêm/sửa/xóa dữ liệu CRUD
+
+## Validation
+**Validation là gì?**
+
+Validation (xác thực dữ liệu) là quá trình kiểm tra tính hợp lệ của dữ liệu đầu vào trước khi lưu vào CSDL hoặc xử lý.
+
+→ Dùng để ngăn người dùng nhập sai, thiếu, hoặc dữ liệu không hợp lệ.
+**Cách Laravel Validation hoạt động**
+
+Laravel có sẵn hệ thống kiểm tra dữ liệu tự động qua:
+* Controller
+* Request riêng (FormRequest)
+* Validator thủ công
