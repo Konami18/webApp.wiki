@@ -21,6 +21,7 @@ Nó được xây dựng dựa trên Symfony, và hoạt động theo mô hình 
 * Web server: Apache hoặc Nginx (thường dùng XAMPP, Laragon).
 * Cơ sở dữ liệu: MySQL, MariaDB, hoặc SQLite.
 * Code Editor: Visual Studio Code hoặc PHPStorm.
+
 **2. Cài đặt Laravel**
 * Mở terminal và chạy lệnh:
 ``` 
