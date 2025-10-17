@@ -79,7 +79,7 @@ foreach ($users as $user) {
 }
 ```
 ## 4.Hàm
-1.Định nghĩa hàm
+* Định nghĩa hàm
 ```
 function tinhChuVi($canh) {
     return $canh * 4;
@@ -87,7 +87,7 @@ function tinhChuVi($canh) {
 
 echo tinhChuVi(5); // 20
 ```
-2.Hàm có tham số mặc định
+* Hàm có tham số mặc định
 ```
 function tinhDienTich($dai, $rong = 10) {
     return $dai * $rong;
