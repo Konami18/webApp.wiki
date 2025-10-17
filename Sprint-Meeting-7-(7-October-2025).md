@@ -4,11 +4,11 @@
 RESTful API là cách xây dựng giao tiếp giữa client và server thông qua HTTP (GET, POST, PUT, DELETE) để thao tác dữ liệu (CRUD)
 
 code:
-# 📘 apiController
+# User story 15: API Controller
 
 Đây là controller dùng để lấy danh sách `User` và trả về dữ liệu dạng JSON.
 
-## 💡 Mã nguồn
+## Mã nguồn
 
 ```php
 <?php
@@ -35,19 +35,3 @@ class apiController extends Controller
 ```
 Demo:
 <img width="1920" height="1080" alt="wiki_w7" src="https://github.com/user-attachments/assets/a209127a-71a1-4a63-be08-9a0a96143745" />
-
-
-
-
-
-
-User story 15: API Controller
-
-Miêu tả:
-
-
-code:
-
-
-
-Demo
