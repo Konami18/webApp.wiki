@@ -56,3 +56,5 @@ class ProductController extends Controller
   <p>{{ $product->name }} - {{ $product->price }} VND</p>
 @endforeach
 ```
+
+# User Story 12 : Authentication
