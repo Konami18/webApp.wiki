@@ -1,4 +1,3 @@
-## # Sprint Meeting 1 on 19/8/2025
 - nội dung môn học
 - code bằng framework nào 
 - cách tính điểm, cách học hiệu quả
