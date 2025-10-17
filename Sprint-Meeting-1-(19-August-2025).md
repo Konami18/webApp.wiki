@@ -15,12 +15,21 @@ Nhiều thư viện/framework hỗ trợ
 Framework Laravel giúp tăng tốc phát triển web.
 
 ## 2. Cú pháp
-File PHP có đuôi .php.
-Mã PHP viết trong thẻ:
-<?php
-?>
-biến khai báo : $
-kiểu dữ liệu: số nguyên, chuỗi, số thực, mảng...
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Thành Phần Cú Pháp | Quy Tắc/Ví Dụ
+-- | --
+Thẻ PHP | Mã phải nằm trong <?php ... ?>.
+Dấu chấm phẩy | Mọi câu lệnh phải kết thúc bằng ;.
+Biến | Bắt buộc phải bắt đầu bằng $ (ví dụ: $ten_bien = "giá trị";).
+Xuất dữ liệu | Sử dụng echo hoặc print để hiển thị nội dung ra trình duyệt.
+Khối lệnh | Sử dụng { } cho các cấu trúc điều kiện (if, else) hoặc hàm.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 
 3.Cấu trúc điều khiển
 if-else
