@@ -104,3 +104,34 @@ php artisan migrate
 > * belongsToMany (Nhiều–Nhiều)
 * Hỗ trợ truy vấn nhanh qua cú pháp ngắn gọn: where(), find(), create(), update(), delete().
 * Giúp mã dễ đọc, dễ bảo trì và giảm lỗi khi thao tác CSDL.
+
+**Ví dụ**
+* Model: app/Models/Product.php
+```
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Product extends Model
+{
+    protected $fillable = ['name', 'price'];
+}
+```
+* Thao tác với Eloquent:
+```
+// Thêm sản phẩm mới
+Product::create(['name' => 'Laptop', 'price' => 15000000]);
+
+// Lấy tất cả sản phẩm
+$products = Product::all();
+
+// Tìm sản phẩm theo id
+$product = Product::find(1);
+
+// Cập nhật sản phẩm
+$product->price = 14000000;
+$product->save();
+
+// Xóa sản phẩm
+Product::destroy(1);
+```
