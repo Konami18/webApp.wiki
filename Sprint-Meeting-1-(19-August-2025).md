@@ -78,15 +78,23 @@ foreach ($users as $user) {
     echo "Xin chào, $user <br>";
 }
 ```
-4.Hàm
-hàm chỉ chạy khi được gọi
-cú pháp: 
-function tenHam($thamSo, ...) {
-   // phần thân hàm  
-       return;
- 
+## 4.Hàm
+1.Định nghĩa hàm
+```
+function tinhChuVi($canh) {
+    return $canh * 4;
 }
-có 2 loại hàm đó là hàm do người dùng định nghĩa và hàm có sẵn
+
+echo tinhChuVi(5); // 20
+```
+2.Hàm có tham số mặc định
+```
+function tinhDienTich($dai, $rong = 10) {
+    return $dai * $rong;
+}
+
+echo tinhDienTich(5); // 50
+```
 
 5. Vai trò
 Tạo trang web động
