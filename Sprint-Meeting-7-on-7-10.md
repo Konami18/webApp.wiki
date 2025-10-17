@@ -8,7 +8,7 @@ Các route thường trả về dữ liệu dạng JSON để client (web, mobil
 Ví dụ: API quản lý danh sách người dùng, sản phẩm, bài viết...
 
 User Story 15: API Controller
-1. Miêu tả (What is it?)
+#1. Miêu tả (What is it?)
 
 API Controller là một loại controller chuyên biệt trong Laravel dùng để xử lý các yêu cầu từ API (Application Programming Interface).
 Nó chịu trách nhiệm nhận request, gọi logic xử lý (model/service) và trả về dữ liệu ở dạng JSON cho client (web, mobile app, Postman, v.v.).
