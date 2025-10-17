@@ -58,3 +58,12 @@ class ProductController extends Controller
 ```
 
 # User Story 12 : Authentication
+**Khái niệm :**
+* Authentication (xác thực) là quy trình kiểm tra danh tính người dùng 
+* Ví dụ : Khi người dùng đăng nhập bằng email + mật khẩu.
+Hệ thống xác nhận: “Người này có thực sự là ai họ nói không?”
+> * Nếu đúng → cho phép truy cập.
+> * Nếu sai → từ chối truy cập.
+*  Authentication ≠ Authorization
+> Authentication: Ai đang đăng nhập vào hệ thống?
+> Authorization: Người đó được làm gì trong hệ thống?
