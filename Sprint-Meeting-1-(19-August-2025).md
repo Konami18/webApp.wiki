@@ -5,7 +5,8 @@
 - làm quen với code php , lavarel
 - cài môi trường code
 - điều kiện học trên coursera
-# 1. Giới thiệu PHP
+# User Story 1: PHP
+##  1. Giới thiệu PHP
 PHP là một ngôn ngữ lập trình mã nguồn mở, chuyên dùng để phát triển ứng dụng web động.
 Khi người dùng truy cập trang web, server sẽ chạy mã PHP, sau đó trả về kết quả là HTML/CSS/JS cho trình duyệt.
 Dễ học, cú pháp gần giống C, Java.
