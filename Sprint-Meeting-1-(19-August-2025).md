@@ -48,13 +48,13 @@ switch ($day) {
 }
 ```
 ### vòng lặp
-1. for (Biết trước số lần lặp)
+* For (Biết trước số lần lặp)
 ```
 for ($i = 1; $i <= 5; $i++) {
     echo "Lần lặp thứ $i <br>";
 }
 ```
-2. While (Lặp khi điều kiện còn đúng)
+* While (Lặp khi điều kiện còn đúng)
 ```
 $i = 1;
 while ($i <= 5) {
@@ -62,7 +62,7 @@ while ($i <= 5) {
     $i++;
 }
 ```
-3.Do...while (Chạy ít nhất 1 lần, sau đó mới kiểm tra điều kiện)
+* Do...while (Chạy ít nhất 1 lần, sau đó mới kiểm tra điều kiện)
 ```
 $i = 1;
 do {
@@ -70,7 +70,7 @@ do {
     $i++;
 } while ($i <= 5);
 ```
-4. Foreach (Duyệt qua mảng hoặc danh sách dữ liệu)
+* Foreach (Duyệt qua mảng hoặc danh sách dữ liệu)
 ```
 $users = ["An", "Bình", "Cường"];
 
