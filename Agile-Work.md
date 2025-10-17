@@ -1,4 +1,4 @@
-# 1st Sprint Meeting on 19 August 2025
+## # Sprint Meeting 1 on 19/8/2025
 - nội dung môn học
 - code bằng framework nào 
 - cách tính điểm, cách học hiệu quả
@@ -6,7 +6,7 @@
 - làm quen với code php , lavarel
 - cài môi trường code
 - điều kiện học trên coursera
-1. Giới thiệu PHP
+# 1. Giới thiệu PHP
 PHP là một ngôn ngữ lập trình mã nguồn mở, chuyên dùng để phát triển ứng dụng web động.
 Khi người dùng truy cập trang web, server sẽ chạy mã PHP, sau đó trả về kết quả là HTML/CSS/JS cho trình duyệt.
 Dễ học, cú pháp gần giống C, Java.
