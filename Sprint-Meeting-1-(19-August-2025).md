@@ -46,23 +46,26 @@ Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhi�
 }
 ```
 ### vòng lặp
-Giúp lặp lại một đoạn mã nhiều lần
+1. for (Biết trước số lần lặp)
 ```for ($i = 1; $i <= 5; $i++) {
     echo "Lần lặp thứ $i <br>";
 }
 ```
+2. While (Lặp khi điều kiện còn đúng)
 ```$i = 1;
 while ($i <= 5) {
     echo "Giá trị hiện tại: $i <br>";
     $i++;
 }
 ```
+3.Do...while (Chạy ít nhất 1 lần, sau đó mới kiểm tra điều kiện)
 ```$i = 1;
 do {
     echo "Số: $i <br>";
     $i++;
 } while ($i <= 5);
 ```
+4. Foreach (Duyệt qua mảng hoặc danh sách dữ liệu)
 ```$users = ["An", "Bình", "Cường"];
 
 foreach ($users as $user) {
