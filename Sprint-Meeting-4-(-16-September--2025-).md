@@ -90,3 +90,17 @@ public function down(): void
 ```
 php artisan migrate
 ```
+# User story 10: Eloquent ORM
+**Khái niệm**
+* Eloquent ORM là hệ thống quản lý đối tượng – quan hệ (Object Relational Mapping) tích hợp sẵn trong Laravel.
+* Giúp làm việc với cơ sở dữ liệu bằng cú pháp hướng đối tượng (OOP) thay vì viết câu lệnh SQL thủ công.
+* Mỗi Model trong Laravel tương ứng với một bảng trong Database.
+
+**Chức năng**
+* Tương tác dữ liệu: thêm, sửa, xóa, truy vấn dữ liệu một cách dễ dàng.
+* Quản lý mối quan hệ giữa các bảng:
+> * hasOne (1–1)
+> * hasMany (1–Nhiều)
+> * belongsToMany (Nhiều–Nhiều)
+* Hỗ trợ truy vấn nhanh qua cú pháp ngắn gọn: where(), find(), create(), update(), delete().
+* Giúp mã dễ đọc, dễ bảo trì và giảm lỗi khi thao tác CSDL.
