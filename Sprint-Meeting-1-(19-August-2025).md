@@ -16,9 +16,9 @@ Framework Laravel giúp tăng tốc phát triển web.
 
 ## 2. Cú pháp
 * Thẻ PHP : Mã phải bắt đầu `<?php...?>`
-_<?php
+`<?php
     // code
-?>_
+?>`
 * Dấu chấm phẩy : Mọi câu lệnh phải kết thúc bằng ;.
 * Biến : Bắt buộc phải bắt đầu bằng $ (ví dụ: $ten_bien = "giá trị";).
 * Xuất dữ liệu : Sử dụng echo hoặc print để hiển thị nội dung ra trình duyệt.
