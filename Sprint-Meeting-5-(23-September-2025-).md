@@ -67,3 +67,12 @@ Hệ thống xác nhận: “Người này có thực sự là ai họ nói khô
 *  Authentication ≠ Authorization
 > * Authentication: Ai đang đăng nhập vào hệ thống?
 > * Authorization: Người đó được làm gì trong hệ thống?
+
+**Cách hoạt động Authentication trong Laravel**
+Khi người dùng đăng nhập:
+* Laravel kiểm tra thông tin trong bảng users (mặc định).
+* Nếu đúng, Laravel tạo session hoặc token lưu trạng thái đăng nhập.
+* Mỗi request sau đó đều được kiểm tra bằng middleware auth.
+Laravel hỗ trợ nhiều “guard” (bộ xác thực):
+* web → dùng session (cho web)
+* api → dùng token (cho API)
