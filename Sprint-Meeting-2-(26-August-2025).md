@@ -15,6 +15,7 @@ Nó được xây dựng dựa trên Symfony, và hoạt động theo mô hình 
 * Công cụ Artisan CLI: Hỗ trợ tạo model, controller, migration nhanh bằng dòng lệnh.
 * Cộng đồng & Package phong phú: Dễ mở rộng tính năng và có nhiều tài nguyên học tập.
 ## 3. Thiết lập môi trường phát triển Laravel
+### **Tạo myWeb sử dụng laravel framework (sử dụng compose)** 
 **1. Cài đặt các công cụ cần thiết**
 * PHP (phiên bản ≥ 8.0)
 * Composer: Trình quản lý gói cho PHP (dùng để cài Laravel và các thư viện liên quan).
@@ -57,4 +58,3 @@ DB_DATABASE=ten_csdl
 DB_USERNAME=root
 DB_PASSWORD=
 ```
-## 4. Tạo myWeb sử dụng laravel framework (sử dụng compose) 
