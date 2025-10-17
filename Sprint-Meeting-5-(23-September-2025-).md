@@ -65,5 +65,5 @@ Hệ thống xác nhận: “Người này có thực sự là ai họ nói khô
 > * Nếu đúng → cho phép truy cập.
 > * Nếu sai → từ chối truy cập.
 *  Authentication ≠ Authorization
-> Authentication: Ai đang đăng nhập vào hệ thống?
-> Authorization: Người đó được làm gì trong hệ thống?
+> * Authentication: Ai đang đăng nhập vào hệ thống?
+> * Authorization: Người đó được làm gì trong hệ thống?
