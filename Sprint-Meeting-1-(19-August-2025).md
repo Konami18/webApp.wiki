@@ -14,7 +14,7 @@ Tích hợp tốt với CSDL MySQL,MongoDB…
 Nhiều thư viện/framework hỗ trợ
 Framework Laravel giúp tăng tốc phát triển web.
 
-2. Cú pháp
+## 2. Cú pháp
 File PHP có đuôi .php.
 Mã PHP viết trong thẻ:
 <?php
