@@ -59,6 +59,7 @@ Laravel có sẵn hệ thống kiểm tra dữ liệu tự động qua:
 * Controller
 * Request riêng (FormRequest)
 * Validator thủ công
+
 **Cách dùng phổ biến nhất (trong Controller)**
 ```
 public function store(Request $request)
@@ -74,3 +75,21 @@ public function store(Request $request)
     return redirect()->back()->with('success', 'Thêm người dùng thành công');
 }
 ```
+## Liên kết dữ liệu với Aiven
+* Aiven là nền tảng cung cấp database trên cloud như PostgreSQL, MySQL, Redis, Kafka,…
+* Giúp kết nối ứng dụng Laravel/PHP với cơ sở dữ liệu từ xa dễ dàng.
+
+**Cách làm:**
+1. Tạo service database trên Aiven.io
+2. Lấy host, port, user, password, database name.
+3. Thêm vào file .env của Laravel:
+```
+DB_CONNECTION=mysql
+DB_HOST=your-host.aivencloud.com
+DB_PORT=12345
+DB_DATABASE=dbname
+DB_USERNAME=user
+DB_PASSWORD=pass
+```
+4. Chạy php artisan migrate để kiểm tra kết nối.
+ > Kết quả: Laravel sẽ kết nối và lưu dữ liệu trực tiếp trên Aiven Cloud.
