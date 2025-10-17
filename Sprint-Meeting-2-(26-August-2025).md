@@ -21,4 +21,39 @@ Nó được xây dựng dựa trên Symfony, và hoạt động theo mô hình 
 * Web server: Apache hoặc Nginx (thường dùng XAMPP, Laragon).
 * Cơ sở dữ liệu: MySQL, MariaDB, hoặc SQLite.
 * Code Editor: Visual Studio Code hoặc PHPStorm.
+**2. Cài đặt Laravel**
+* Mở terminal và chạy lệnh:
+``` 
+composer create-project laravel/laravel ten_du_an
+```
+* Hoặc cài đặt toàn cục:
+```
+composer global require laravel/installer
+laravel new ten_du_an
+```
+**3. Chạy ứng dụng**
+* Di chuyển vào thư mục dự án:
+```
+cd ten_du_an
+```
+* Khởi động server:
+```
+php artisan serve
+```
+* Truy cập trình duyệt tại địa chỉ:
+```
+http://localhost:8000
+```
+**4. Cấu hình môi trường (.env)**
+* File .env chứa các thiết lập hệ thống:
+```
+APP_NAME=Laravel
+APP_ENV=local
+APP_KEY=base64:...
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_DATABASE=ten_csdl
+DB_USERNAME=root
+DB_PASSWORD=
+```
 ## 4. Tạo myWeb sử dụng laravel framework (sử dụng compose) 
