@@ -29,3 +29,7 @@ session_destroy();
 * Xóa hết: Session::flush();
 
 Driver lưu trữ có thể là: file, database, redis, …
+
+## CSRF
+
+<img width="1224" height="449" alt="image" src="https://github.com/user-attachments/assets/d2160950-7ef1-47c7-ad18-cbcb9be6894a" />
