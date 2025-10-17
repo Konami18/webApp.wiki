@@ -4,7 +4,7 @@
 > → Cả 3 kết hợp tạo thành mô hình MVC trong Laravel.
 ***
 
-# User Story 5: Route
+# User Story 5: Route (Ai sẽ xử lý?)
 **Định nghĩa:**
 * Là thành phần định nghĩa đường dẫn (URL) mà người dùng truy cập.
 * Khi người dùng gõ một URL, Route sẽ quyết định hàm hoặc Controller nào được gọi để xử lý yêu cầu đó.
@@ -21,3 +21,11 @@ Route::get('/hello', function () {
 ```
 Khi truy cập http://localhost:8000/hello, trình duyệt sẽ hiển thị:
 Xin chào Laravel!
+
+# User story 6: Controller ( Xử lý như thế nào?)
+**Định nghĩa:**
+* Là nơi xử lý logic ứng dụng — nhận yêu cầu từ Route, thao tác dữ liệu (Model) và gửi kết quả cho View.
+
+**Chức năng:**
+* Tách riêng phần xử lý logic ra khỏi Route.
+* Giúp mã dễ bảo trì, dễ mở rộng theo mô hình MVC.
