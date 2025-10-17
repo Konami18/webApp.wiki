@@ -34,9 +34,41 @@ if ($age >= 18) {
 ```
 ### switch-case
 Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhiều if – else if
+```switch ($day) {
+    case "Monday":
+        echo "Hôm nay là Thứ Hai";
+        break;
+    case "Tuesday":
+        echo "Hôm nay là Thứ Ba";
+        break;
+    default:
+        echo "Không rõ ngày!";
+}
+```
 ### vòng lặp
 Giúp lặp lại một đoạn mã nhiều lần
+```for ($i = 1; $i <= 5; $i++) {
+    echo "Lần lặp thứ $i <br>";
+}
+```
+```$i = 1;
+while ($i <= 5) {
+    echo "Giá trị hiện tại: $i <br>";
+    $i++;
+}
+```
+```$i = 1;
+do {
+    echo "Số: $i <br>";
+    $i++;
+} while ($i <= 5);
+```
+```$users = ["An", "Bình", "Cường"];
 
+foreach ($users as $user) {
+    echo "Xin chào, $user <br>";
+}
+```
 4.Hàm
 hàm chỉ chạy khi được gọi
 cú pháp: 
