@@ -24,6 +24,7 @@ Framework Laravel giúp tăng tốc phát triển web.
 ## 3.Cấu trúc điều khiển
 ### if-else
 Dùng để kiểm tra điều kiện và thực hiện hành động nếu điều kiện đúng
+
 //$age = 18;
 
 if ($age >= 18) {
