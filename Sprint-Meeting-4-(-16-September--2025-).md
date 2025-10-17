@@ -52,3 +52,41 @@ $product->save();
 // Xóa sản phẩm
 Product::destroy(1);
 ```
+# User Story 9: Migration
+**Khái niệm**
+* Migration là công cụ trong Laravel giúp tạo, chỉnh sửa và quản lý cấu trúc cơ sở dữ liệu (Database) bằng mã PHP.
+* Được xem như “phiên bản hóa” CSDL (Database Version Control).
+* Giúp nhiều lập trình viên làm việc nhóm dễ dàng mà không cần chia sẻ file SQL thủ công.
+
+**Chức năng**
+* Tạo bảng (table), cột (column), khóa chính – khóa ngoại.
+* Cập nhật hoặc xóa cấu trúc bảng khi cần.
+* Đồng bộ CSDL giữa các môi trường phát triển.
+* Kết hợp tốt với Seeder để thêm dữ liệu mẫu.
+
+**Ví dụ :**
+* Tạo file migration:
+```
+php artisan make:migration create_users_table
+```
+* Trong file database/migrations/..._create_users_table.php:
+```
+public function up(): void
+{
+    Schema::create('users', function (Blueprint $table) {
+        $table->id();
+        $table->string('name');
+        $table->string('email')->unique();
+        $table->timestamps();
+    });
+}
+
+public function down(): void
+{
+    Schema::dropIfExists('users');
+}
+```
+* Chạy lệnh để tạo bảng trong database:
+```
+php artisan migrate
+```
