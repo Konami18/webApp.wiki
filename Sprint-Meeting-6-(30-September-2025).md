@@ -9,3 +9,18 @@ Session (phiên làm việc) là nơi lưu trữ tạm thời thông tin ngườ
 1. Người dùng truy cập website → Server tạo Session ID.
 2. Trình duyệt lưu ID đó trong cookie.
 3. Mỗi lần gửi yêu cầu, trình duyệt gửi lại ID → Server biết người đó là ai.
+
+**Trong PHP**
+```
+session_start();
+$_SESSION['username'] = 'PhamDuy';
+echo $_SESSION['username'];
+session_destroy();
+```
+**Trong Laravel**
+* Lưu: session(['key' => 'value']);
+* Lấy: session('key');
+* Xóa: Session::forget('key');
+* Xóa hết: Session::flush();
+
+Driver lưu trữ có thể là: file, database, redis, …
