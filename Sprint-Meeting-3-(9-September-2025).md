@@ -12,7 +12,8 @@
 **Chức năng:**
 * Xác định URL → hành động cần thực hiện.
 * Chuyển dữ liệu từ người dùng đến Controller.
-Ví dụ : 
+
+**Ví dụ : **
 ```
 // File: routes/web.php
 Route::get('/hello', function () {
@@ -29,3 +30,45 @@ Xin chào Laravel!
 **Chức năng:**
 * Tách riêng phần xử lý logic ra khỏi Route.
 * Giúp mã dễ bảo trì, dễ mở rộng theo mô hình MVC.
+
+**Ví dụ:**
+* Tạo Controller:
+```
+php artisan make:controller HelloController
+```
+* Trong file app/Http/Controllers/HelloController.php:
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class HelloController extends Controller
+{
+    public function index() {
+        return view('hello', ['name' => 'Laravel']);
+    }
+}
+```
+* Cập nhật Route:
+```
+Route::get('/hello', [App\Http\Controllers\HelloController::class, 'index']);
+```
+# User story 7: View (Hiển thị kết quả ra sao?)
+**Định nghĩa:**
+* Là phần giao diện người dùng (UI) — nơi hiển thị nội dung web.
+* Laravel dùng Blade Template Engine để viết View gọn hơn.
+**Ví dụ:**
+* Tạo file resources/views/hello.blade.php
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chào Laravel</title>
+</head>
+<body>
+    <h1>Xin chào, {{ $name }}!</h1>
+</body>
+</html>
+```
