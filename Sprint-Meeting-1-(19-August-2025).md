@@ -24,7 +24,8 @@ Framework Laravel giúp tăng tốc phát triển web.
 ## 3.Cấu trúc điều khiển
 ### if-else
 Dùng để kiểm tra điều kiện và thực hiện hành động nếu điều kiện đúng
-```$age = 18;
+```
+$age = 18;
 
 if ($age >= 18) {
     echo "Đủ tuổi đăng ký tài khoản!";
@@ -34,7 +35,8 @@ if ($age >= 18) {
 ```
 ### switch-case
 Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhiều if – else if
-```switch ($day) {
+```
+switch ($day) {
     case "Monday":
         echo "Hôm nay là Thứ Hai";
         break;
@@ -53,21 +55,24 @@ for ($i = 1; $i <= 5; $i++) {
 }
 ```
 2. While (Lặp khi điều kiện còn đúng)
-```$i = 1;
+```
+$i = 1;
 while ($i <= 5) {
     echo "Giá trị hiện tại: $i <br>";
     $i++;
 }
 ```
 3.Do...while (Chạy ít nhất 1 lần, sau đó mới kiểm tra điều kiện)
-```$i = 1;
+```
+$i = 1;
 do {
     echo "Số: $i <br>";
     $i++;
 } while ($i <= 5);
 ```
 4. Foreach (Duyệt qua mảng hoặc danh sách dữ liệu)
-```$users = ["An", "Bình", "Cường"];
+```
+$users = ["An", "Bình", "Cường"];
 
 foreach ($users as $user) {
     echo "Xin chào, $user <br>";
