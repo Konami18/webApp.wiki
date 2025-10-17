@@ -31,5 +31,11 @@ session_destroy();
 Driver lưu trữ có thể là: file, database, redis, …
 
 ## CSRF
+**Mục đích**
 
-<img width="1224" height="449" alt="image" src="https://github.com/user-attachments/assets/d2160950-7ef1-47c7-ad18-cbcb9be6894a" />
+CSRF token dùng để bảo vệ các form POST/PUT/DELETE khỏi tấn công giả mạo yêu cầu (Cross-Site Request Forgery)
+
+**Cách hoạt động**
+* Laravel tự sinh token CSRF và lưu trong session/cookie của người dùng.
+* Khi gửi form, token đó được gửi kèm để xác thực yêu cầu là hợp lệ.
+* Nếu token sai hoặc thiếu → Laravel chặn request (lỗi 419 | Page Expired).
