@@ -1,12 +1,18 @@
 # User story 14: Phát triển Refful API trong Laravel
 
 **Miêu tả:**
-RESTful API là cách xây dựng giao tiếp giữa client và server thông qua HTTP (GET, POST, PUT, DELETE) để thao tác dữ liệu (CRUD)
+* RESTful API là giao diện cho phép ứng dụng khác (web, mobile, frontend) gửi và nhận dữ liệu qua các phương thức HTTP như:
+> * GET: lấy dữ liệu
+> * POST: thêm dữ liệu
+> * PUT: cập nhật dữ liệu
+> * DELETE: xóa dữ liệu
+* Laravel hỗ trợ sẵn các công cụ để tạo API nhanh, chuẩn REST, dễ mở rộng và quản lý.
 
 code:
 # User story 15: API Controller
+API Controller: là controller chuyên xử lý dữ liệu API, trả về JSON thay vì giao diện
 
-Đây là controller dùng để lấy danh sách `User` và trả về dữ liệu dạng JSON.
+→ Dùng để tạo API cho web, mobile hoặc frontend (React, Vue, Flutter, …).
 
 ## Mã nguồn
 
