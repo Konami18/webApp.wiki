@@ -47,7 +47,8 @@ Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhi�
 ```
 ### vòng lặp
 1. for (Biết trước số lần lặp)
-```for ($i = 1; $i <= 5; $i++) {
+```
+for ($i = 1; $i <= 5; $i++) {
     echo "Lần lặp thứ $i <br>";
 }
 ```
