@@ -13,7 +13,7 @@
 * Xác định URL → hành động cần thực hiện.
 * Chuyển dữ liệu từ người dùng đến Controller.
 
-**Ví dụ : **
+**Ví dụ 👍 **
 ```
 // File: routes/web.php
 Route::get('/hello', function () {
@@ -59,6 +59,7 @@ Route::get('/hello', [App\Http\Controllers\HelloController::class, 'index']);
 **Định nghĩa:**
 * Là phần giao diện người dùng (UI) — nơi hiển thị nội dung web.
 * Laravel dùng Blade Template Engine để viết View gọn hơn.
+
 **Ví dụ:**
 * Tạo file resources/views/hello.blade.php
 ```
