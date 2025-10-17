@@ -21,10 +21,13 @@ Framework Laravel giúp tăng tốc phát triển web.
 * Xuất dữ liệu : Sử dụng echo hoặc print để hiển thị nội dung ra trình duyệt.
 * Khối lệnh : Sử dụng { } cho các cấu trúc điều kiện (if, else) hoặc hàm.
 
-3.Cấu trúc điều khiển
-if-else
-switch-case
-vòng lặp
+## 3.Cấu trúc điều khiển
+### if-else
+Dùng để kiểm tra điều kiện và thực hiện hành động nếu điều kiện đúng
+### switch-case
+Dùng để so sánh 1 biến với nhiều giá trị khác nhau, thay cho nhiều if – else if
+### vòng lặp
+Giúp lặp lại một đoạn mã nhiều lần
 
 4.Hàm
 hàm chỉ chạy khi được gọi
