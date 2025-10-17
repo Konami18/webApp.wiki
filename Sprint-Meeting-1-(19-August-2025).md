@@ -103,7 +103,3 @@ echo tinhDienTich(5); // 50
 * Quản lý người dùng: Xử lý đăng ký, đăng nhập, phân quyền (admin, user), bảo vệ các chức năng riêng tư
 * Bảo mật: Hỗ trợ mã hóa mật khẩu, chống SQL Injection, CSRF, XSS và các lỗ hổng phổ biến
 * Xây dựng hệ thống lớn: Laravel có kiến trúc MVC, giúp chia nhỏ chức năng, dễ mở rộng, dễ bảo trì và làm việc nhóm
-# 2 n Sprint Meeting on 26 August 2025
-# user story 1
-# user story 2
-# tạo webapp sử dụng lavarel framework 
