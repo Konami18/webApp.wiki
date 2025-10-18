@@ -6,6 +6,8 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6c39f54-0aaa-41f3-8fed-4abddf2d8a1b" />
 
 > * R – Read: Đọc / truy xuất dữ liệu
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e65dce9-869d-4e54-b622-726520d2c81a" />
+
 > * U – Update: Cập nhật dữ liệu
 > * D – Delete: Xóa dữ liệu
 * Trong Laravel, CRUD được thực hiện dễ dàng nhờ Eloquent ORM và Route – Controller – View
