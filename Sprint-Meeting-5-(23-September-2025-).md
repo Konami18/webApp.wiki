@@ -2,6 +2,9 @@
 **Khái niệm**
 * CRUD là viết tắt của 4 thao tác cơ bản khi làm việc với cơ sở dữ liệu:
 > * C – Create: Thêm mới dữ liệu
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6c39f54-0aaa-41f3-8fed-4abddf2d8a1b" />
+
 > * R – Read: Đọc / truy xuất dữ liệu
 > * U – Update: Cập nhật dữ liệu
 > * D – Delete: Xóa dữ liệu
